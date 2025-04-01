@@ -15,7 +15,7 @@ Flags:
 
 ### Starting
 
-Use `./guerrillad start` to start.
+Use `./guerrillad serve` to start.
 
 When the daemon starts running, it will read the config and create the servers.
 Logging some info messages to the stderr. It will then change the stderr outpout
